@@ -358,7 +358,7 @@ if __name__ == '__main__':
     from pathlib import Path
     from datetime import datetime, timezone
 
-    carpeta = Path('evidencias_reciclabot')
+    carpeta = Path('evidencias')
     carpeta.mkdir(exist_ok=True)
     with (carpeta / 'pruebas.csv').open('w', newline='', encoding='utf-8-sig') as f:
         escritor = csv.DictWriter(f, fieldnames=list(registros[0]))
