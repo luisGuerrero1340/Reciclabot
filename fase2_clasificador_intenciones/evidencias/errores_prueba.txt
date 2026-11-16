@@ -1,0 +1,14 @@
+¿qué es el reciclaje? | real: importancia | predicha: recoleccion
+¿qué se hace con los materiales reciclados? | real: importancia | predicha: clasificar_imagen
+¿dónde deposito las medicinas caducadas? | real: peligrosos | predicha: papel_carton
+¿dónde deposito la chatarra? | real: metal | predicha: papel_carton
+¿dónde entrego medicinas caducadas? | real: peligrosos | predicha: acopio
+¿los cables de luz se reciclan? | real: electronicos | predicha: importancia
+¿dónde van los focos fundidos? | real: vidrio | predicha: papel_carton
+¿una televisión vieja se recicla? | real: electronicos | predicha: plastico
+tengo una tablet rota | real: electronicos | predicha: vidrio
+¿los cuadernos usados van en papel? | real: papel_carton | predicha: sanitarios
+¿dónde entrego el cartón para reciclar? | real: acopio | predicha: papel_carton
+tengo libretas y hojas usadas | real: papel_carton | predicha: sanitarios
+quiero ser más sustentable | real: consejos | predicha: despedida
+libros viejos que ya no quiero | real: papel_carton | predicha: electronicos

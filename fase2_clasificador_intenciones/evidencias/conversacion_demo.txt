@@ -1,0 +1,20 @@
+Usuario: Hola
+ReciclaBot [saludo +1.46]: ¡Hola! Soy ReciclaBot, tu asistente para separar correctamente los residuos en casa. Pregúntame, por ejemplo, "¿dónde tiro las pilas?" o "¿cómo separo el plástico?". Escribe "ayuda" para ver todos los temas.
+
+Usuario: ¿Dónde van los frascos de vidrio?
+ReciclaBot [vidrio +0.96]: Las botellas y los frascos de vidrio van en inorgánicos reciclables: enjuágalos y retira las tapas. No los mezcles con focos, espejos, cerámica, loza ni vidrio de ventanas, que tienen otra composición y no se reciclan con el vidrio común; envuélvelos para evitar cortaduras y deposítalos en inorgánicos no reciclables (los focos ahorradores van a un punto de manejo especial).
+
+Usuario: Tengo unas pilas viejas, ¿a dónde las llevo?
+ReciclaBot [electronicos +0.53]: Las pilas, baterías, celulares, cargadores, cables y demás aparatos electrónicos son residuos de manejo especial: no van en la basura común porque contienen metales pesados. Guárdalos en una bolsa o caja aparte y llévalos a un punto de acopio de electrónicos (por ejemplo, jornadas como el Reciclatrón en la Ciudad de México) o a los contenedores de pilas que hay en escuelas, plazas y tiendas participantes.
+
+Usuario: Te mando una foto de mi basura
+ReciclaBot [clasificar_imagen +0.68]: La identificación de residuos por fotografía estará disponible en la siguiente fase del proyecto: podrás enviar una imagen y te diré de qué material es y en qué contenedor va. Por ahora, descríbeme el residuo con palabras (por ejemplo, "frasco de vidrio").
+
+Usuario: ¿Qué clima habrá mañana?
+ReciclaBot [desconocida -0.47]: No logré identificar tu consulta. Puedo ayudarte con orgánicos, plásticos, papel y cartón, vidrio, metales, electrónicos, residuos peligrosos, residuos sanitarios, centros de acopio, recolección y consejos. Intenta mencionar el material, por ejemplo: "¿dónde tiro los frascos de vidrio?".
+
+Usuario: ¿Cómo puedo generar menos basura?
+ReciclaBot [consejos +0.81]: Tres acciones sencillas: 1) Reduce: lleva bolsa y termo reutilizables y evita productos con exceso de empaque. 2) Reutiliza: los frascos, las cajas y las bolsas pueden tener una segunda vida antes de desecharse. 3) Separa desde casa: orgánicos, reciclables y no reciclables en contenedores distintos. Comprar a granel y hacer composta reducen todavía más tu basura.
+
+Usuario: Gracias, adiós
+ReciclaBot [agradecimiento +0.93]: ¡Con gusto! Cada residuo bien separado cuenta. ¿Tienes otra duda sobre reciclaje?

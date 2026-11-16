@@ -1,0 +1,409 @@
+﻿frase,intencion
+hola,saludo
+"hola, buenos días",saludo
+buenas tardes,saludo
+"buenas noches, ¿estás ahí?",saludo
+qué tal,saludo
+hola ReciclaBot,saludo
+"hey, hola",saludo
+buen día,saludo
+saludos,saludo
+"hola, ¿cómo estás?",saludo
+qué onda,saludo
+buenas,saludo
+hola de nuevo,saludo
+"hola, ¿me puedes ayudar?",saludo
+muy buenos días,saludo
+"hola, buenas tardes",saludo
+hola bot,saludo
+"buenos días, ReciclaBot",saludo
+"hola, ¿qué tal?",saludo
+"hola, ¿cómo va todo?",saludo
+"saludos, buen día",saludo
+"hola, aquí estoy otra vez",saludo
+"holaa, ¿hay alguien?",saludo
+buenas noches,saludo
+adiós,despedida
+hasta luego,despedida
+nos vemos,despedida
+bye,despedida
+"me voy, hasta luego",despedida
+hasta mañana,despedida
+"eso es todo, adiós",despedida
+chao,despedida
+nos vemos luego,despedida
+hasta pronto,despedida
+ya me tengo que ir,despedida
+me despido,despedida
+salir,despedida
+"cuídate, adiós",despedida
+"ya terminé, bye",despedida
+quiero salir,despedida
+terminar la conversación,despedida
+"adiós, ReciclaBot",despedida
+hasta la vista,despedida
+"bueno, me retiro",despedida
+"nos vemos después, adiós",despedida
+"listo, me voy",despedida
+cerrar el chat,despedida
+hasta la próxima,despedida
+gracias,agradecimiento
+muchas gracias,agradecimiento
+te lo agradezco,agradecimiento
+gracias por la ayuda,agradecimiento
+"excelente, gracias",agradecimiento
+mil gracias,agradecimiento
+muy amable,agradecimiento
+"genial, gracias",agradecimiento
+"perfecto, gracias",agradecimiento
+"gracias, me sirvió mucho",agradecimiento
+"ok, gracias",agradecimiento
+te agradezco mucho,agradecimiento
+"súper, gracias",agradecimiento
+gracias ReciclaBot,agradecimiento
+"muy útil, gracias",agradecimiento
+gracias por la información,agradecimiento
+muchísimas gracias,agradecimiento
+"qué buena ayuda, gracias",agradecimiento
+"gracias, ya me quedó claro",agradecimiento
+"muy bien, gracias",agradecimiento
+gracias por explicarme,agradecimiento
+te agradezco la orientación,agradecimiento
+"eres muy amable, gracias",agradecimiento
+"gracias, eso era todo",agradecimiento
+¿qué puedes hacer?,ayuda
+ayuda,ayuda
+menú,ayuda
+¿en qué me puedes ayudar?,ayuda
+muéstrame las opciones,ayuda
+¿qué temas manejas?,ayuda
+no sé cómo usarte,ayuda
+¿cómo funcionas?,ayuda
+dame instrucciones,ayuda
+¿qué sabes hacer?,ayuda
+necesito ayuda con el bot,ayuda
+lista de temas,ayuda
+¿sobre qué puedo preguntar?,ayuda
+explícame qué haces,ayuda
+opciones disponibles,ayuda
+"ayúdame, no sé qué preguntar",ayuda
+¿cuáles son tus funciones?,ayuda
+quiero ver el menú de opciones,ayuda
+¿qué tipo de preguntas respondes?,ayuda
+instrucciones de uso,ayuda
+¿me muestras los temas disponibles?,ayuda
+¿para qué sirves?,ayuda
+dime qué puedes hacer,ayuda
+"ayuda, por favor",ayuda
+¿dónde tiro las cáscaras de fruta?,organicos
+"tengo restos de comida, ¿a qué bote van?",organicos
+¿las cáscaras de huevo son orgánicas?,organicos
+¿qué hago con los residuos de jardín?,organicos
+¿el café molido va en orgánicos?,organicos
+sobras de comida,organicos
+¿las hojas secas van con los orgánicos?,organicos
+¿puedo hacer composta con las cáscaras?,organicos
+¿dónde van los restos de verdura?,organicos
+¿los huesos de pollo son orgánicos?,organicos
+"tengo pasto cortado, ¿dónde lo tiro?",organicos
+¿en qué contenedor van los orgánicos?,organicos
+¿la tortilla vieja es residuo orgánico?,organicos
+residuos orgánicos de la cocina,organicos
+¿de qué color es el bote de los orgánicos?,organicos
+restos de fruta y verdura,organicos
+¿dónde tiro los restos de comida?,organicos
+¿el pan duro va en orgánicos?,organicos
+"bolsas de té usadas, ¿son orgánicas?",organicos
+¿las cáscaras de naranja se pueden compostar?,organicos
+¿los residuos orgánicos van en el bote verde?,organicos
+tengo desechos de jardín y ramas,organicos
+cáscaras de papa y zanahoria,organicos
+¿dónde tiro la comida que se echó a perder?,organicos
+¿cómo separo las botellas de plástico?,plastico
+¿el unicel se recicla?,plastico
+¿dónde tiro las bolsas de plástico?,plastico
+¿las botellas de PET van en reciclables?,plastico
+¿qué hago con los popotes?,plastico
+tengo envases de shampoo vacíos,plastico
+¿las tapas de las botellas se reciclan?,plastico
+¿los tuppers viejos son reciclables?,plastico
+¿debo aplastar las botellas de plástico?,plastico
+quiero reciclar plastico,plastico
+¿el envase de yogurt va en plásticos?,plastico
+¿los vasos desechables de plástico se reciclan?,plastico
+¿hay que enjuagar los envases de plástico?,plastico
+botellas de refresco vacías,plastico
+¿qué plásticos sí se pueden reciclar?,plastico
+tengo muchas botellas de PET,plastico
+¿las bolsas del súper se reciclan?,plastico
+¿el plástico de burbujas se recicla?,plastico
+envases de plástico de leche,plastico
+¿los cubiertos de plástico van en reciclables?,plastico
+¿las botellas de agua van con el plástico?,plastico
+quiero separar el plástico correctamente,plastico
+¿los platos de unicel se reciclan?,plastico
+¿qué significa el número en las botellas de plástico?,plastico
+tengo cajas de cartón y periódicos viejos,papel_carton
+¿dónde van las revistas?,papel_carton
+¿la caja de pizza sucia se recicla?,papel_carton
+¿cómo reciclo el papel?,papel_carton
+¿los cuadernos usados van en papel?,papel_carton
+tengo mucho cartón de paquetes,papel_carton
+¿el papel con grapas se puede reciclar?,papel_carton
+¿dónde tiro los folletos de publicidad?,papel_carton
+¿las cajas de cereal van con el cartón?,papel_carton
+¿el papel encerado se recicla?,papel_carton
+libros viejos que ya no quiero,papel_carton
+¿tengo que aplanar las cajas?,papel_carton
+¿el cartón mojado sirve para reciclar?,papel_carton
+hojas de papel impresas,papel_carton
+¿dónde deposito el periódico?,papel_carton
+tengo papel de oficina para reciclar,papel_carton
+¿las cajas de zapatos se reciclan?,papel_carton
+¿el cartón de los paquetes se recicla?,papel_carton
+periódicos y revistas viejas,papel_carton
+¿dónde van los sobres de papel?,papel_carton
+¿el papel de regalo se puede reciclar?,papel_carton
+¿las bolsas de papel van con el cartón?,papel_carton
+tengo libretas y hojas usadas,papel_carton
+¿cómo preparo el cartón para reciclarlo?,papel_carton
+¿los frascos de vidrio se reciclan?,vidrio
+¿qué hago con un espejo roto?,vidrio
+¿dónde tiro las botellas de vidrio?,vidrio
+¿los focos van con el vidrio?,vidrio
+¿debo quitar la tapa de los frascos?,vidrio
+tengo vasos de vidrio rotos,vidrio
+¿la cerámica se recicla con el vidrio?,vidrio
+¿el vidrio roto es peligroso de tirar?,vidrio
+frascos de mermelada vacíos,vidrio
+¿el vidrio de una ventana se recicla?,vidrio
+¿se puede reciclar la loza rota?,vidrio
+botellas de vino vacías,vidrio
+¿en qué contenedor va el vidrio?,vidrio
+¿hay que enjuagar los frascos de vidrio?,vidrio
+quiero reciclar vidrio,vidrio
+tengo frascos de vidrio vacíos,vidrio
+¿los vasos de cristal se reciclan?,vidrio
+¿dónde van los focos fundidos?,vidrio
+botellas de cerveza de vidrio,vidrio
+¿debo quitar las etiquetas de los frascos de vidrio?,vidrio
+¿el vidrio va con los reciclables?,vidrio
+se me rompió un plato de vidrio,vidrio
+¿los frascos de café se reciclan?,vidrio
+botellas de vidrio de salsa,vidrio
+¿dónde tiro las latas de aluminio?,metal
+tengo latas de hojalata y chatarra,metal
+¿las latas de atún se reciclan?,metal
+¿qué hago con un aerosol vacío?,metal
+¿el aluminio va en reciclables?,metal
+¿debo aplastar las latas?,metal
+tengo tubos de cobre viejos,metal
+¿las tapas de metal se reciclan?,metal
+¿dónde deposito la chatarra?,metal
+latas de refresco vacías,metal
+¿el papel aluminio se recicla?,metal
+¿las ollas viejas son chatarra?,metal
+¿hay que enjuagar las latas?,metal
+¿qué metales se pueden reciclar?,metal
+tengo fierro viejo,metal
+latas de atún y de verduras,metal
+¿dónde tiro las latas de cerveza?,metal
+tengo una bicicleta vieja de fierro,metal
+¿el acero inoxidable se recicla?,metal
+tapas de metal de frascos,metal
+¿las latas van con el aluminio?,metal
+tengo clavos y tornillos viejos,metal
+¿la hojalata se recicla?,metal
+cacerolas y sartenes de metal viejos,metal
+tengo pilas usadas y un celular viejo,electronicos
+¿dónde tiro un cargador que ya no sirve?,electronicos
+¿las pilas van a la basura normal?,electronicos
+¿qué hago con una computadora vieja?,electronicos
+tengo cables y audífonos descompuestos,electronicos
+¿dónde llevo las baterías usadas?,electronicos
+¿una televisión vieja se recicla?,electronicos
+¿cómo desecho un celular descompuesto?,electronicos
+tengo una impresora que ya no funciona,electronicos
+¿las pilas son residuos peligrosos?,electronicos
+¿dónde tiro una laptop vieja?,electronicos
+aparatos electrónicos que ya no uso,electronicos
+¿qué hago con las pilas AA?,electronicos
+¿los cables de luz se reciclan?,electronicos
+tengo una tablet rota,electronicos
+tengo un celular que ya no sirve,electronicos
+¿dónde tiro las baterías de litio?,electronicos
+¿qué hago con un monitor viejo?,electronicos
+tengo un cargador roto,electronicos
+¿los aparatos electrónicos se reciclan?,electronicos
+¿dónde dejo las pilas usadas?,electronicos
+tengo un control remoto descompuesto,electronicos
+¿dónde tiro un teclado y un mouse viejos?,electronicos
+una bocina que ya no funciona,electronicos
+se me caducaron unos medicamentos,peligrosos
+¿qué hago con el aceite de cocina usado?,peligrosos
+¿dónde tiro la pintura que sobró?,peligrosos
+tengo jeringas usadas en casa,peligrosos
+¿los medicamentos vencidos van a la basura?,peligrosos
+¿dónde tiro el aceite del coche?,peligrosos
+tengo solvente y thinner sobrante,peligrosos
+¿qué hago con un termómetro de mercurio?,peligrosos
+¿dónde deposito las medicinas caducadas?,peligrosos
+pintura vieja que ya no sirve,peligrosos
+¿puedo tirar el thinner al drenaje?,peligrosos
+tengo insecticida que ya no uso,peligrosos
+¿el aceite de cocina se tira al fregadero?,peligrosos
+¿dónde se entregan los medicamentos caducos?,peligrosos
+residuos químicos de limpieza,peligrosos
+medicamentos caducados,peligrosos
+¿dónde tiro las pastillas vencidas?,peligrosos
+¿qué hago con el aceite de motor?,peligrosos
+tengo un jarabe caducado,peligrosos
+¿dónde entrego medicinas caducadas?,peligrosos
+tengo agujas de insulina usadas,peligrosos
+¿la pintura en aerosol es residuo peligroso?,peligrosos
+¿dónde tiro el cloro y los químicos de limpieza?,peligrosos
+¿qué hago con el insecticida que sobró?,peligrosos
+¿dónde van los pañales?,sanitarios
+¿el papel higiénico se recicla?,sanitarios
+¿dónde tiro las toallas sanitarias?,sanitarios
+¿los cubrebocas van en reciclables?,sanitarios
+"tengo pañales sucios, ¿a qué bote van?",sanitarios
+¿las colillas de cigarro se reciclan?,sanitarios
+¿dónde tiro los chicles?,sanitarios
+¿las servilletas usadas son orgánicas?,sanitarios
+toallitas húmedas usadas,sanitarios
+¿los rastrillos desechables se reciclan?,sanitarios
+¿dónde van las curitas usadas?,sanitarios
+¿los hisopos van a reciclables?,sanitarios
+papel de baño usado,sanitarios
+¿cómo tiro los residuos sanitarios?,sanitarios
+¿los pañales son reciclables?,sanitarios
+¿dónde tiro los pañales usados?,sanitarios
+pañales y toallitas,sanitarios
+¿el papel de baño se recicla?,sanitarios
+¿las toallas femeninas son reciclables?,sanitarios
+¿dónde van los cubrebocas usados?,sanitarios
+"tengo residuos sanitarios, ¿dónde los pongo?",sanitarios
+¿los pañuelos desechables usados se reciclan?,sanitarios
+¿las colillas van en orgánicos?,sanitarios
+¿los tampones se reciclan?,sanitarios
+¿qué día pasa el camión de la basura?,recoleccion
+¿cuál es el horario de recolección?,recoleccion
+¿a qué hora pasa el camión?,recoleccion
+¿el camión pasa los domingos?,recoleccion
+¿qué días recogen los reciclables?,recoleccion
+calendario de recolección,recoleccion
+¿hay recolección en días festivos?,recoleccion
+¿cuándo pasa la basura en mi colonia?,recoleccion
+¿cada cuándo recogen la basura?,recoleccion
+¿a qué hora debo sacar la basura?,recoleccion
+¿qué día recogen los orgánicos?,recoleccion
+horario del camión de basura,recoleccion
+¿el camión de reciclaje pasa cada semana?,recoleccion
+"no pasó el camión hoy, ¿cuándo vuelve?",recoleccion
+¿quién recoge la basura en mi zona?,recoleccion
+¿cuándo pasa el camión de la basura?,recoleccion
+¿a qué hora recogen la basura en mi calle?,recoleccion
+¿qué días pasa la recolección de reciclables?,recoleccion
+¿el camión pasa en días festivos?,recoleccion
+horarios de recolección de basura,recoleccion
+¿cuándo recogen la basura orgánica?,recoleccion
+¿a qué hora pasa el camión los sábados?,recoleccion
+quiero saber el día de recolección,recoleccion
+¿el servicio de recolección pasa hoy?,recoleccion
+¿hay un centro de acopio cerca?,acopio
+¿dónde puedo llevar mis reciclables?,acopio
+¿dónde queda el punto limpio más cercano?,acopio
+¿dónde entrego el PET?,acopio
+¿hay máquinas para reciclar botellas?,acopio
+¿dónde está el reciclatrón?,acopio
+centros de acopio en mi ciudad,acopio
+¿a dónde llevo lo que separé?,acopio
+¿los supermercados reciben reciclables?,acopio
+¿dónde puedo entregar latas y botellas?,acopio
+¿hay contenedores de reciclaje en la plaza?,acopio
+quiero llevar mis residuos a reciclar,acopio
+¿a qué hora abre el centro de acopio?,acopio
+¿dónde reciben cartón?,acopio
+punto de reciclaje cercano,acopio
+¿dónde hay un centro de reciclaje cerca de mí?,acopio
+¿dónde puedo dejar mis reciclables?,acopio
+¿a dónde llevo las botellas de PET?,acopio
+busco un centro de acopio,acopio
+¿dónde entrego el cartón para reciclar?,acopio
+¿hay un punto limpio en mi colonia?,acopio
+¿dónde reciben latas de aluminio?,acopio
+¿dónde está el centro de acopio más cercano?,acopio
+quiero entregar mis reciclables,acopio
+dame consejos para generar menos basura,consejos
+¿cómo puedo reducir mi basura?,consejos
+¿qué puedo reutilizar en casa?,consejos
+tips para reciclar mejor,consejos
+¿cómo evito usar tanto plástico?,consejos
+¿qué son las tres erres?,consejos
+quiero ser más sustentable,consejos
+¿cómo reduzco el desperdicio en mi casa?,consejos
+ideas para reutilizar frascos y cajas,consejos
+¿cómo empiezo a separar la basura en casa?,consejos
+recomendaciones para reciclar,consejos
+¿qué puedo hacer para contaminar menos?,consejos
+consejos para comprar con menos empaques,consejos
+¿cómo ahorro bolsas de plástico?,consejos
+quiero generar menos residuos,consejos
+dame tips para reducir residuos,consejos
+¿cómo reutilizo las botellas de plástico?,consejos
+¿qué puedo hacer para reciclar mejor?,consejos
+consejos para separar la basura en casa,consejos
+¿cómo evito generar tanta basura?,consejos
+ideas para reducir el plástico en casa,consejos
+recomendaciones para reutilizar envases,consejos
+¿cómo puedo ser más ecológico en casa?,consejos
+tips para generar menos basura,consejos
+¿por qué es importante reciclar?,importancia
+¿qué es el reciclaje?,importancia
+¿para qué sirve separar la basura?,importancia
+¿de verdad sirve reciclar?,importancia
+¿qué beneficios tiene reciclar?,importancia
+¿reciclar ayuda al medio ambiente?,importancia
+¿qué pasa con la basura que no se recicla?,importancia
+¿reciclar reduce la contaminación?,importancia
+dame razones para reciclar,importancia
+¿qué impacto tiene la basura en el planeta?,importancia
+¿por qué separar los residuos?,importancia
+¿cuánto tarda en degradarse el plástico?,importancia
+¿qué se hace con los materiales reciclados?,importancia
+convénceme de reciclar,importancia
+¿por qué no tirar todo junto?,importancia
+¿qué importancia tiene reciclar?,importancia
+¿para qué sirve reciclar?,importancia
+¿por qué debo separar mi basura?,importancia
+¿qué beneficios tiene separar los residuos?,importancia
+¿qué le pasa al planeta si no reciclamos?,importancia
+¿reciclar de verdad ayuda?,importancia
+¿cuál es el beneficio de reciclar?,importancia
+¿qué pasa si tiro todo junto?,importancia
+¿por qué es importante separar la basura?,importancia
+"te envío una foto del residuo, ¿qué es?",clasificar_imagen
+¿puedes ver qué residuo es en esta imagen?,clasificar_imagen
+quiero subir una foto para saber dónde va,clasificar_imagen
+"analiza esta imagen, por favor",clasificar_imagen
+¿de qué material es lo que sale en la foto?,clasificar_imagen
+"mira la foto, ¿esto se recicla?",clasificar_imagen
+clasifica esta imagen,clasificar_imagen
+"aquí está la foto del envase, ¿qué es?",clasificar_imagen
+dime qué residuo aparece en la imagen,clasificar_imagen
+adjunto una foto del objeto,clasificar_imagen
+reconoce el material de esta fotografía,clasificar_imagen
+te comparto una imagen de mi basura,clasificar_imagen
+¿qué ves en esta foto?,clasificar_imagen
+identifica el residuo de la imagen,clasificar_imagen
+quiero clasificar una foto,clasificar_imagen
+te envío una imagen de un envase,clasificar_imagen
+¿me puedes decir qué es esto en la foto?,clasificar_imagen
+quiero mandarte una foto de un residuo,clasificar_imagen
+¿puedes analizar una fotografía?,clasificar_imagen
+subo una imagen para que la clasifiques,clasificar_imagen
+mira esta imagen y dime en qué contenedor va,clasificar_imagen
+te adjunto la foto de la basura,clasificar_imagen
+¿qué material ves en esta imagen?,clasificar_imagen
+identifica lo que aparece en la foto,clasificar_imagen

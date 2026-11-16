@@ -1,0 +1,31 @@
+﻿conversacion,entrada,esperada,fase1_reglas,fase2_clasificador,puntaje_fase2,ok_fase1,ok_fase2
+1,Hola,saludo,saludo,saludo,1.46,True,True
+1,¿Dónde tiro las cáscaras de fruta?,organicos,organicos,organicos,0.57,True,True
+1,Gracias,agradecimiento,agradecimiento,agradecimiento,2.26,True,True
+2,Buenos días,saludo,saludo,saludo,0.72,True,True
+2,¿Cómo separo las botellas de plástico?,plastico,plastico,plastico,0.65,True,True
+2,¿Y las bolsas de plástico?,plastico,plastico,plastico,0.62,True,True
+2,Adiós,despedida,despedida,despedida,0.85,True,True
+3,Tengo cajas de cartón y periódicos viejos,papel_carton,papel_carton,papel_carton,0.78,True,True
+3,¿Qué hago con una caja de pizza sucia?,papel_carton,papel_carton,papel_carton,0.19,True,True
+4,¿Los frascos de vidrio se reciclan?,vidrio,vidrio,vidrio,0.96,True,True
+4,¿Y los focos?,vidrio,vidrio,vidrio,-0.08,True,True
+4,salir,despedida,despedida,despedida,0.56,True,True
+5,¿DÓNDE TIRO LAS LATAS DE ALUMINIO?,metal,metal,metal,0.64,True,True
+5,gracias,agradecimiento,agradecimiento,agradecimiento,2.26,True,True
+6,Tengo pilas usadas y un celular viejo,electronicos,electronicos,electronicos,0.79,True,True
+6,¿Dónde las puedo llevar?,acopio,acopio,acopio,0.75,True,True
+7,Se me caducaron unos medicamentos,peligrosos,peligrosos,peligrosos,0.77,True,True
+7,¿Y el aceite de cocina usado?,peligrosos,peligrosos,peligrosos,0.47,True,True
+8,¿Dónde van los pañales y el papel higiénico?,sanitarios,sanitarios,sanitarios,0.88,True,True
+8,Hasta luego,despedida,despedida,despedida,0.81,True,True
+9,¿Qué día pasa el camión de la basura?,recoleccion,recoleccion,recoleccion,0.88,True,True
+9,¿Hay un centro de acopio cerca?,acopio,acopio,acopio,0.78,True,True
+10,¿Qué puedes hacer?,ayuda,ayuda,ayuda,0.51,True,True
+10,Dame consejos para generar menos basura,consejos,consejos,consejos,0.79,True,True
+10,"Perfecto, gracias",agradecimiento,agradecimiento,agradecimiento,0.77,True,True
+11,   ,vacio,vacio,vacio,0.0,True,True
+11,¿Por qué es importante reciclar?,importancia,importancia,importancia,0.94,True,True
+12,¿Qué clima habrá mañana?,desconocida,desconocida,desconocida,-0.47,True,True
+12,Quiero tirar plastco,desconocida,desconocida,desconocida,-0.73,True,True
+12,¿Dónde tiro botellas de plástico y latas?,plastico,plastico,plastico,0.17,True,True

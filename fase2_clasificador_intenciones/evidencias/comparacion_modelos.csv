@@ -1,0 +1,13 @@
+﻿preprocesamiento,representacion,clasificador,f1_macro,desv_f1,accuracy
+sin preprocesar,BoW,Naive Bayes,0.698,0.042,0.708
+sin preprocesar,BoW,SVM lineal,0.796,0.056,0.804
+sin preprocesar,TF-IDF,Naive Bayes,0.753,0.065,0.757
+sin preprocesar,TF-IDF,SVM lineal,0.804,0.048,0.809
+stopwords completas,BoW,Naive Bayes,0.762,0.049,0.764
+stopwords completas,BoW,SVM lineal,0.785,0.024,0.789
+stopwords completas,TF-IDF,Naive Bayes,0.77,0.038,0.772
+stopwords completas,TF-IDF,SVM lineal,0.813,0.045,0.818
+propuesto (4 técnicas),BoW,Naive Bayes,0.749,0.025,0.752
+propuesto (4 técnicas),BoW,SVM lineal,0.804,0.034,0.804
+propuesto (4 técnicas),TF-IDF,Naive Bayes,0.778,0.046,0.782
+propuesto (4 técnicas),TF-IDF,SVM lineal,0.827,0.042,0.828
