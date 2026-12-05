@@ -1,0 +1,45 @@
+Pruebas funcionales de la API REST de ReciclaBot — 2026-12-04 22:00
+Servidor: https://mitsubishi-clothing-geometry-bible.trycloudflare.com
+
+Caso                                   Solicitud              Esperado Obtenido      ms  Resultado
+Estado del servicio                    GET /health                 200      200     231  OK
+Chatbot: consulta de material          POST /chatbot               200      200     231  OK
+                                        ↳ Las pilas, baterías, celulares, cargadores, cables y demás aparatos electrónicos son residuos de manejo especi
+Chatbot: saludo                        POST /chatbot               200      200     240  OK
+                                        ↳ ¡Hola! Soy ReciclaBot, tu asistente para separar correctamente los residuos en casa. Pregúntame, por ejemplo, 
+Chatbot: fuera de dominio              POST /chatbot               200      200     230  OK
+                                        ↳ No logré identificar tu consulta. Puedo ayudarte con orgánicos, plásticos, papel y cartón, vidrio, metales, el
+Chatbot: mensaje vacío                 POST /chatbot               400      400     216  OK
+                                        ↳ El campo 'mensaje' no puede estar vacío.
+Chatbot: cuerpo que no es JSON         POST /chatbot               400      400     215  OK
+                                        ↳ Se esperaba un cuerpo JSON con el campo "mensaje".
+Visión: foto de vidrio                 POST /predict-image         200      200     296  OK
+Visión: foto de cartón                 POST /predict-image         200      200     372  OK
+Visión: sin archivo                    POST /predict-image         400      400     240  OK
+                                        ↳ Falta el campo 'imagen' en la solicitud.
+Visión: extensión no permitida         POST /predict-image         415      415     210  OK
+                                        ↳ Formato no permitido. Usa una imagen JPG, JPEG, PNG o WEBP.
+Visión: archivo dañado                 POST /predict-image         422      422     322  OK
+                                        ↳ El archivo no es una imagen válida o está dañado.
+Visión: archivo de más de 5 MB         POST /predict-image         413      413    1867  OK
+                                        ↳ El archivo supera el límite de 5 MB.
+Agente: sólo texto                     POST /agente                200      200     240  OK
+                                        ↳ Los medicamentos caducos, aceites, pinturas, solventes, jeringas y productos químicos son residuos peligrosos:
+Agente: sólo imagen                    POST /agente                200      200     319  OK
+                                        ↳ La foto parece **metal** (confianza 100%). Va en inorgánicos reciclables (metales). Enjuágalo y, si es una lat
+Agente: texto + imagen (coinciden)     POST /agente                200      200     337  OK
+                                        ↳ La foto parece **plástico** (confianza 100%). Va en inorgánicos reciclables (plásticos). Vacíalo, enjuágalo y 
+Agente: texto + imagen (discrepan)     POST /agente                200      200     349  OK
+                                        ↳ La foto parece **vidrio** (confianza 100%). Va en inorgánicos reciclables (vidrio). Enjuágalo y retira la tapa
+Agente: memoria de la conversación     POST /agente                200      200     226  OK
+                                        ↳ Sobre vidrio (por lo que veníamos platicando): Lleva las botellas y frascos limpios y sin tapa a un centro de 
+Agente: sin mensaje ni imagen          POST /agente                400      400     227  OK
+                                        ↳ Envía un mensaje, una imagen o ambos.
+Valoración de una respuesta            POST /feedback              200      200     247  OK
+Ruta inexistente                       GET /no-existe              404      404     324  OK
+                                        ↳ El recurso solicitado no existe.
+Método no permitido                    GET /agente                 405      405     377  OK
+                                        ↳ Método no permitido para este recurso.
+Métricas de monitoreo                  GET /metrics                200      200     373  OK
+
+Resultado: 22/22 casos correctos.
