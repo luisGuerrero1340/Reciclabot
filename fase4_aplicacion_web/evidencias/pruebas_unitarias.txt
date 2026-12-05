@@ -1,0 +1,43 @@
+test_consulta_de_material (test_agente.PruebasAgente.test_consulta_de_material) ... ok
+test_discrepancia_texto_imagen (test_agente.PruebasAgente.test_discrepancia_texto_imagen) ... ok
+test_fuera_de_dominio_no_adivina (test_agente.PruebasAgente.test_fuera_de_dominio_no_adivina) ... ok
+test_imagen_con_confianza_alta (test_agente.PruebasAgente.test_imagen_con_confianza_alta) ... ok
+test_imagen_con_confianza_media_responde_con_cautela (test_agente.PruebasAgente.test_imagen_con_confianza_media_responde_con_cautela) ... ok
+test_imagen_dudosa_el_texto_decide (test_agente.PruebasAgente.test_imagen_dudosa_el_texto_decide) ... ok
+test_imagen_dudosa_pide_aclaracion (test_agente.PruebasAgente.test_imagen_dudosa_pide_aclaracion) ... ok
+test_material_que_la_vision_no_reconoce (test_agente.PruebasAgente.test_material_que_la_vision_no_reconoce) ... ok
+test_memoria_en_pregunta_de_seguimiento (test_agente.PruebasAgente.test_memoria_en_pregunta_de_seguimiento) ... ok
+test_r1_entrada_vacia (test_agente.PruebasAgente.test_r1_entrada_vacia) ... ok
+test_r2_saludo (test_agente.PruebasAgente.test_r2_saludo) ... ok
+test_r3_pide_la_foto (test_agente.PruebasAgente.test_r3_pide_la_foto) ... ok
+test_r4_advertencia_de_seguridad (test_agente.PruebasAgente.test_r4_advertencia_de_seguridad) ... ok
+test_toda_decision_trae_traza_con_percepcion_y_accion (test_agente.PruebasAgente.test_toda_decision_trae_traza_con_percepcion_y_accion) ... ok
+test_detector_de_materiales (test_agente.PruebasPLN.test_detector_de_materiales) ... ok
+test_fusion_rescata_con_palabras_clave (test_agente.PruebasPLN.test_fusion_rescata_con_palabras_clave) ... ok
+test_preprocesamiento_conserva_palabras_de_pregunta (test_agente.PruebasPLN.test_preprocesamiento_conserva_palabras_de_pregunta) ... ok
+test_agente_contexto_invalido_400 (test_api.PruebasAPI.test_agente_contexto_invalido_400) ... ok
+test_agente_sin_nada_400 (test_api.PruebasAPI.test_agente_sin_nada_400) ... ok
+ok
+test_agente_solo_texto (test_api.PruebasAPI.test_agente_solo_texto) ... ok
+test_agente_texto_e_imagen (test_api.PruebasAPI.test_agente_texto_e_imagen) ... ok
+test_chatbot_mensaje_demasiado_largo_400 (test_api.PruebasAPI.test_chatbot_mensaje_demasiado_largo_400) ... ok
+test_chatbot_mensaje_vacio_400 (test_api.PruebasAPI.test_chatbot_mensaje_vacio_400) ... ok
+test_chatbot_responde (test_api.PruebasAPI.test_chatbot_responde) ... ok
+test_chatbot_sin_json_400 (test_api.PruebasAPI.test_chatbot_sin_json_400) ... ok
+test_chatbot_usa_el_contexto (test_api.PruebasAPI.test_chatbot_usa_el_contexto) ... ok
+test_feedback_y_metricas (test_api.PruebasAPI.test_feedback_y_metricas) ... ok
+test_health (test_api.PruebasAPI.test_health) ... ok
+test_metodo_no_permitido_405 (test_api.PruebasAPI.test_metodo_no_permitido_405) ... ok
+test_predict_image (test_api.PruebasAPI.test_predict_image) ... ok
+test_predict_image_archivo_danado_422 (test_api.PruebasAPI.test_predict_image_archivo_danado_422) ... ok
+test_predict_image_demasiado_grande_413 (test_api.PruebasAPI.test_predict_image_demasiado_grande_413) ... ok
+test_predict_image_extension_no_permitida_415 (test_api.PruebasAPI.test_predict_image_extension_no_permitida_415) ... C:\Users\luisa\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py:113: ResourceWarning: unclosed file <_io.FileIO name='C:\\Users\\luisa\\AppData\\Local\\Temp\\tmppnvjgrgg' mode='rb+' closefd=True>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_predict_image_sin_archivo_400 (test_api.PruebasAPI.test_predict_image_sin_archivo_400) ... ok
+test_ruta_inexistente_404_en_json (test_api.PruebasAPI.test_ruta_inexistente_404_en_json) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 6.251s
+
+OK

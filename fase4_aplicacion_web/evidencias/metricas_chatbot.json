@@ -1,0 +1,1685 @@
+{
+ "dataset": {
+  "frases": 488,
+  "clases": 18,
+  "fase2": 408,
+  "nuevas": 80,
+  "entrenamiento": 366,
+  "prueba": 122
+ },
+ "comparacion_cv": [
+  {
+   "configuracion": "Fase 2 · TF-IDF de palabras · datos de la Fase 2",
+   "clases": 17,
+   "frases": 408,
+   "f1_cv": 0.827,
+   "desv": 0.042
+  },
+  {
+   "configuracion": "TF-IDF de palabras + caracteres · datos de la Fase 2",
+   "clases": 17,
+   "frases": 408,
+   "f1_cv": 0.835,
+   "desv": 0.037
+  },
+  {
+   "configuracion": "TF-IDF de palabras · datos finales",
+   "clases": 18,
+   "frases": 488,
+   "f1_cv": 0.82,
+   "desv": 0.047
+  },
+  {
+   "configuracion": "Final · TF-IDF de palabras + caracteres · datos finales",
+   "clases": 18,
+   "frases": 488,
+   "f1_cv": 0.839,
+   "desv": 0.029
+  }
+ ],
+ "prueba_particion_fase2": {
+  "palabras": {
+   "accuracy": 0.863,
+   "precision_macro": 0.872,
+   "recall_macro": 0.863,
+   "f1_macro": 0.86
+  },
+  "palabras+caracteres": {
+   "accuracy": 0.882,
+   "precision_macro": 0.893,
+   "recall_macro": 0.882,
+   "f1_macro": 0.88
+  }
+ },
+ "seleccion": {
+  "umbral": -0.1,
+  "corte": 0.2,
+  "acc_dominio_sin_umbral": 0.848,
+  "tolerancia": 0.05,
+  "acc_dominio_maxima": 0.874,
+  "elegido": {
+   "umbral": -0.1,
+   "corte": 0.2,
+   "acc_dominio_clasificador_umbral": 0.713,
+   "acc_dominio_agente": 0.828,
+   "rechazo_fuera_dominio": 0.833,
+   "criterio": 0.8305
+  },
+  "rejilla": [
+   {
+    "umbral": -0.5,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.825,
+    "acc_dominio_agente": 0.871,
+    "rechazo_fuera_dominio": 0.444,
+    "criterio": 0.6576
+   },
+   {
+    "umbral": -0.5,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.825,
+    "acc_dominio_agente": 0.871,
+    "rechazo_fuera_dominio": 0.444,
+    "criterio": 0.6576
+   },
+   {
+    "umbral": -0.5,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.825,
+    "acc_dominio_agente": 0.874,
+    "rechazo_fuera_dominio": 0.444,
+    "criterio": 0.659
+   },
+   {
+    "umbral": -0.5,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.825,
+    "acc_dominio_agente": 0.874,
+    "rechazo_fuera_dominio": 0.444,
+    "criterio": 0.659
+   },
+   {
+    "umbral": -0.5,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.825,
+    "acc_dominio_agente": 0.871,
+    "rechazo_fuera_dominio": 0.444,
+    "criterio": 0.6576
+   },
+   {
+    "umbral": -0.4,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.807,
+    "acc_dominio_agente": 0.865,
+    "rechazo_fuera_dominio": 0.5,
+    "criterio": 0.6825
+   },
+   {
+    "umbral": -0.4,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.807,
+    "acc_dominio_agente": 0.865,
+    "rechazo_fuera_dominio": 0.5,
+    "criterio": 0.6825
+   },
+   {
+    "umbral": -0.4,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.807,
+    "acc_dominio_agente": 0.868,
+    "rechazo_fuera_dominio": 0.5,
+    "criterio": 0.6839
+   },
+   {
+    "umbral": -0.4,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.807,
+    "acc_dominio_agente": 0.868,
+    "rechazo_fuera_dominio": 0.5,
+    "criterio": 0.6839
+   },
+   {
+    "umbral": -0.4,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.807,
+    "acc_dominio_agente": 0.865,
+    "rechazo_fuera_dominio": 0.5,
+    "criterio": 0.6825
+   },
+   {
+    "umbral": -0.3,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.77,
+    "acc_dominio_agente": 0.851,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.7031
+   },
+   {
+    "umbral": -0.3,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.77,
+    "acc_dominio_agente": 0.851,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.7031
+   },
+   {
+    "umbral": -0.3,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.77,
+    "acc_dominio_agente": 0.853,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.7045
+   },
+   {
+    "umbral": -0.3,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.77,
+    "acc_dominio_agente": 0.853,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.7045
+   },
+   {
+    "umbral": -0.3,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.77,
+    "acc_dominio_agente": 0.851,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.7031
+   },
+   {
+    "umbral": -0.25,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.747,
+    "acc_dominio_agente": 0.836,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.6959
+   },
+   {
+    "umbral": -0.25,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.747,
+    "acc_dominio_agente": 0.836,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.6959
+   },
+   {
+    "umbral": -0.25,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.747,
+    "acc_dominio_agente": 0.839,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.6973
+   },
+   {
+    "umbral": -0.25,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.747,
+    "acc_dominio_agente": 0.839,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.6973
+   },
+   {
+    "umbral": -0.25,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.747,
+    "acc_dominio_agente": 0.836,
+    "rechazo_fuera_dominio": 0.556,
+    "criterio": 0.6959
+   },
+   {
+    "umbral": -0.2,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.739,
+    "acc_dominio_agente": 0.836,
+    "rechazo_fuera_dominio": 0.611,
+    "criterio": 0.7237
+   },
+   {
+    "umbral": -0.2,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.739,
+    "acc_dominio_agente": 0.836,
+    "rechazo_fuera_dominio": 0.611,
+    "criterio": 0.7237
+   },
+   {
+    "umbral": -0.2,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.739,
+    "acc_dominio_agente": 0.839,
+    "rechazo_fuera_dominio": 0.611,
+    "criterio": 0.7251
+   },
+   {
+    "umbral": -0.2,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.739,
+    "acc_dominio_agente": 0.839,
+    "rechazo_fuera_dominio": 0.611,
+    "criterio": 0.7251
+   },
+   {
+    "umbral": -0.2,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.739,
+    "acc_dominio_agente": 0.836,
+    "rechazo_fuera_dominio": 0.611,
+    "criterio": 0.7237
+   },
+   {
+    "umbral": -0.15,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.724,
+    "acc_dominio_agente": 0.83,
+    "rechazo_fuera_dominio": 0.722,
+    "criterio": 0.7763
+   },
+   {
+    "umbral": -0.15,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.724,
+    "acc_dominio_agente": 0.83,
+    "rechazo_fuera_dominio": 0.722,
+    "criterio": 0.7763
+   },
+   {
+    "umbral": -0.15,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.724,
+    "acc_dominio_agente": 0.833,
+    "rechazo_fuera_dominio": 0.722,
+    "criterio": 0.7778
+   },
+   {
+    "umbral": -0.15,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.724,
+    "acc_dominio_agente": 0.833,
+    "rechazo_fuera_dominio": 0.722,
+    "criterio": 0.7778
+   },
+   {
+    "umbral": -0.15,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.724,
+    "acc_dominio_agente": 0.83,
+    "rechazo_fuera_dominio": 0.722,
+    "criterio": 0.7763
+   },
+   {
+    "umbral": -0.1,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.713,
+    "acc_dominio_agente": 0.825,
+    "rechazo_fuera_dominio": 0.833,
+    "criterio": 0.829
+   },
+   {
+    "umbral": -0.1,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.713,
+    "acc_dominio_agente": 0.825,
+    "rechazo_fuera_dominio": 0.833,
+    "criterio": 0.829
+   },
+   {
+    "umbral": -0.1,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.713,
+    "acc_dominio_agente": 0.828,
+    "rechazo_fuera_dominio": 0.833,
+    "criterio": 0.8305
+   },
+   {
+    "umbral": -0.1,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.713,
+    "acc_dominio_agente": 0.828,
+    "rechazo_fuera_dominio": 0.833,
+    "criterio": 0.8305
+   },
+   {
+    "umbral": -0.1,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.713,
+    "acc_dominio_agente": 0.825,
+    "rechazo_fuera_dominio": 0.833,
+    "criterio": 0.829
+   },
+   {
+    "umbral": -0.05,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.687,
+    "acc_dominio_agente": 0.816,
+    "rechazo_fuera_dominio": 0.889,
+    "criterio": 0.8525
+   },
+   {
+    "umbral": -0.05,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.687,
+    "acc_dominio_agente": 0.816,
+    "rechazo_fuera_dominio": 0.889,
+    "criterio": 0.8525
+   },
+   {
+    "umbral": -0.05,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.687,
+    "acc_dominio_agente": 0.819,
+    "rechazo_fuera_dominio": 0.889,
+    "criterio": 0.8539
+   },
+   {
+    "umbral": -0.05,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.687,
+    "acc_dominio_agente": 0.819,
+    "rechazo_fuera_dominio": 0.889,
+    "criterio": 0.8539
+   },
+   {
+    "umbral": -0.05,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.687,
+    "acc_dominio_agente": 0.816,
+    "rechazo_fuera_dominio": 0.889,
+    "criterio": 0.8525
+   },
+   {
+    "umbral": 0.0,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.655,
+    "acc_dominio_agente": 0.799,
+    "rechazo_fuera_dominio": 0.944,
+    "criterio": 0.8716
+   },
+   {
+    "umbral": 0.0,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.655,
+    "acc_dominio_agente": 0.799,
+    "rechazo_fuera_dominio": 0.944,
+    "criterio": 0.8716
+   },
+   {
+    "umbral": 0.0,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.655,
+    "acc_dominio_agente": 0.802,
+    "rechazo_fuera_dominio": 0.944,
+    "criterio": 0.8731
+   },
+   {
+    "umbral": 0.0,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.655,
+    "acc_dominio_agente": 0.802,
+    "rechazo_fuera_dominio": 0.944,
+    "criterio": 0.8731
+   },
+   {
+    "umbral": 0.0,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.655,
+    "acc_dominio_agente": 0.799,
+    "rechazo_fuera_dominio": 0.944,
+    "criterio": 0.8716
+   },
+   {
+    "umbral": 0.05,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.638,
+    "acc_dominio_agente": 0.793,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8966
+   },
+   {
+    "umbral": 0.05,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.638,
+    "acc_dominio_agente": 0.793,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8966
+   },
+   {
+    "umbral": 0.05,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.638,
+    "acc_dominio_agente": 0.796,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.898
+   },
+   {
+    "umbral": 0.05,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.638,
+    "acc_dominio_agente": 0.796,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.898
+   },
+   {
+    "umbral": 0.05,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.638,
+    "acc_dominio_agente": 0.793,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8966
+   },
+   {
+    "umbral": 0.1,
+    "corte": 0.0,
+    "acc_dominio_clasificador_umbral": 0.626,
+    "acc_dominio_agente": 0.787,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8937
+   },
+   {
+    "umbral": 0.1,
+    "corte": 0.1,
+    "acc_dominio_clasificador_umbral": 0.626,
+    "acc_dominio_agente": 0.787,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8937
+   },
+   {
+    "umbral": 0.1,
+    "corte": 0.2,
+    "acc_dominio_clasificador_umbral": 0.626,
+    "acc_dominio_agente": 0.79,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8951
+   },
+   {
+    "umbral": 0.1,
+    "corte": 0.3,
+    "acc_dominio_clasificador_umbral": 0.626,
+    "acc_dominio_agente": 0.79,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8951
+   },
+   {
+    "umbral": 0.1,
+    "corte": 0.4,
+    "acc_dominio_clasificador_umbral": 0.626,
+    "acc_dominio_agente": 0.787,
+    "rechazo_fuera_dominio": 1.0,
+    "criterio": 0.8937
+   }
+  ]
+ },
+ "prueba": {
+  "clasificador": {
+   "accuracy": 0.811,
+   "precision_macro": 0.816,
+   "recall_macro": 0.8,
+   "f1_macro": 0.796
+  },
+  "clasificador_umbral": {
+   "accuracy": 0.754,
+   "precision_macro": 0.9,
+   "recall_macro": 0.758,
+   "f1_macro": 0.792
+  },
+  "agente": {
+   "accuracy": 0.861,
+   "precision_macro": 0.905,
+   "recall_macro": 0.862,
+   "f1_macro": 0.865
+  },
+  "solo_palabras": {
+   "accuracy": 0.779,
+   "precision_macro": 0.794,
+   "recall_macro": 0.775,
+   "f1_macro": 0.773
+  }
+ },
+ "prueba_final": {
+  "accuracy": 0.861,
+  "precision_macro": 0.905,
+  "recall_macro": 0.862,
+  "f1_macro": 0.865
+ },
+ "reporte": {
+  "acopio": {
+   "precision": 0.833,
+   "recall": 0.714,
+   "f1-score": 0.769,
+   "support": 7.0
+  },
+  "agradecimiento": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 6.0
+  },
+  "ayuda": {
+   "precision": 0.8,
+   "recall": 0.667,
+   "f1-score": 0.727,
+   "support": 6.0
+  },
+  "clasificar_imagen": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 6.0
+  },
+  "consejos": {
+   "precision": 1.0,
+   "recall": 0.714,
+   "f1-score": 0.833,
+   "support": 7.0
+  },
+  "desconocida": {
+   "precision": 0.4,
+   "recall": 1.0,
+   "f1-score": 0.571,
+   "support": 6.0
+  },
+  "despedida": {
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1-score": 0.667,
+   "support": 6.0
+  },
+  "electronicos": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 8.0
+  },
+  "importancia": {
+   "precision": 1.0,
+   "recall": 0.75,
+   "f1-score": 0.857,
+   "support": 8.0
+  },
+  "metal": {
+   "precision": 0.875,
+   "recall": 0.875,
+   "f1-score": 0.875,
+   "support": 8.0
+  },
+  "organicos": {
+   "precision": 0.75,
+   "recall": 1.0,
+   "f1-score": 0.857,
+   "support": 6.0
+  },
+  "papel_carton": {
+   "precision": 0.889,
+   "recall": 1.0,
+   "f1-score": 0.941,
+   "support": 8.0
+  },
+  "peligrosos": {
+   "precision": 1.0,
+   "recall": 0.875,
+   "f1-score": 0.933,
+   "support": 8.0
+  },
+  "plastico": {
+   "precision": 0.75,
+   "recall": 1.0,
+   "f1-score": 0.857,
+   "support": 6.0
+  },
+  "recoleccion": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1-score": 1.0,
+   "support": 6.0
+  },
+  "saludo": {
+   "precision": 1.0,
+   "recall": 0.833,
+   "f1-score": 0.909,
+   "support": 6.0
+  },
+  "sanitarios": {
+   "precision": 1.0,
+   "recall": 0.833,
+   "f1-score": 0.909,
+   "support": 6.0
+  },
+  "vidrio": {
+   "precision": 1.0,
+   "recall": 0.75,
+   "f1-score": 0.857,
+   "support": 8.0
+  }
+ },
+ "errores": [
+  {
+   "frase": "¿debo quitar la tapa de los frascos?",
+   "real": "vidrio",
+   "predicha": "plastico"
+  },
+  {
+   "frase": "¿los frascos de café se reciclan?",
+   "real": "vidrio",
+   "predicha": "organicos"
+  },
+  {
+   "frase": "chao",
+   "real": "despedida",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "¿qué daño hace la basura mezclada?",
+   "real": "importancia",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "hola, ¿me puedes ayudar?",
+   "real": "saludo",
+   "predicha": "ayuda"
+  },
+  {
+   "frase": "¿el papel aluminio se recicla?",
+   "real": "metal",
+   "predicha": "papel_carton"
+  },
+  {
+   "frase": "¿hay contenedores de reciclaje en la plaza?",
+   "real": "acopio",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "¿las servilletas usadas son orgánicas?",
+   "real": "sanitarios",
+   "predicha": "organicos"
+  },
+  {
+   "frase": "¿cuánto tarda en degradarse el plástico?",
+   "real": "importancia",
+   "predicha": "plastico"
+  },
+  {
+   "frase": "no sé cómo usarte",
+   "real": "ayuda",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "cerrar el chat",
+   "real": "despedida",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "¿la pintura en aerosol es residuo peligroso?",
+   "real": "peligrosos",
+   "predicha": "metal"
+  },
+  {
+   "frase": "¿hay un punto limpio en mi colonia?",
+   "real": "acopio",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "quiero ser más sustentable",
+   "real": "consejos",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "lista de temas",
+   "real": "ayuda",
+   "predicha": "desconocida"
+  },
+  {
+   "frase": "quiero llevar una vida más sustentable",
+   "real": "consejos",
+   "predicha": "acopio"
+  },
+  {
+   "frase": "me despido",
+   "real": "despedida",
+   "predicha": "desconocida"
+  }
+ ],
+ "etiquetas": [
+  "acopio",
+  "agradecimiento",
+  "ayuda",
+  "clasificar_imagen",
+  "consejos",
+  "desconocida",
+  "despedida",
+  "electronicos",
+  "importancia",
+  "metal",
+  "organicos",
+  "papel_carton",
+  "peligrosos",
+  "plastico",
+  "recoleccion",
+  "saludo",
+  "sanitarios",
+  "vidrio"
+ ],
+ "matriz": [
+  [
+   5,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   4,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   0,
+   5,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   7,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   8,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   6
+  ]
+ ],
+ "nuevas": {
+  "aciertos": 24,
+  "total": 24,
+  "detalle": [
+   {
+    "frase": "¿En qué bote van las cáscaras de plátano?",
+    "esperada": "organicos",
+    "predicha": "organicos",
+    "puntaje": 0.29,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Tengo un montón de botellas de refresco",
+    "esperada": "plastico",
+    "predicha": "plastico",
+    "puntaje": 0.35,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Las cajas de huevo de cartón se reciclan?",
+    "esperada": "papel_carton",
+    "predicha": "papel_carton",
+    "puntaje": 1.28,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Se me rompió un vaso de vidrio",
+    "esperada": "vidrio",
+    "predicha": "vidrio",
+    "puntaje": 1.12,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Qué hago con las latas de sardinas?",
+    "esperada": "metal",
+    "predicha": "metal",
+    "puntaje": 0.32,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Mi celular ya no prende, ¿dónde lo tiro?",
+    "esperada": "electronicos",
+    "predicha": "electronicos",
+    "puntaje": 0.63,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Tengo medicinas que ya caducaron",
+    "esperada": "peligrosos",
+    "predicha": "peligrosos",
+    "puntaje": 0.74,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Dónde tiro los pañales del bebé?",
+    "esperada": "sanitarios",
+    "predicha": "sanitarios",
+    "puntaje": 0.59,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Mañana pasa el camión de la basura?",
+    "esperada": "recoleccion",
+    "predicha": "recoleccion",
+    "puntaje": 0.67,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Dónde dejo mis botellas para reciclar?",
+    "esperada": "acopio",
+    "predicha": "acopio",
+    "puntaje": 0.06,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Cómo uso menos bolsas de plástico?",
+    "esperada": "consejos",
+    "predicha": "consejos",
+    "puntaje": 0.38,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Sirve de algo reciclar?",
+    "esperada": "importancia",
+    "predicha": "importancia",
+    "puntaje": 0.62,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Te paso una foto para que me digas qué es",
+    "esperada": "clasificar_imagen",
+    "predicha": "clasificar_imagen",
+    "puntaje": 0.4,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Buenas tardes, ¿me ayudas?",
+    "esperada": "saludo",
+    "predicha": "saludo",
+    "puntaje": 0.48,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Muchas gracias por la ayuda",
+    "esperada": "agradecimiento",
+    "predicha": "agradecimiento",
+    "puntaje": 0.7,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Nos vemos, que estés bien",
+    "esperada": "despedida",
+    "predicha": "despedida",
+    "puntaje": 0.17,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Qué temas sabes?",
+    "esperada": "ayuda",
+    "predicha": "ayuda",
+    "puntaje": 0.84,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Dónde va la cáscara de aguacate?",
+    "esperada": "organicos",
+    "predicha": "organicos",
+    "puntaje": 0.07,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Qué hago con un control de tele que ya no sirve?",
+    "esperada": "electronicos",
+    "predicha": "electronicos",
+    "puntaje": 0.28,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Las hojas de un cuaderno viejo se reciclan?",
+    "esperada": "papel_carton",
+    "predicha": "papel_carton",
+    "puntaje": 0.05,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Tengo un frasco de café vacío",
+    "esperada": "vidrio",
+    "predicha": "vidrio",
+    "puntaje": 0.53,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Dónde va una lata de chiles?",
+    "esperada": "metal",
+    "predicha": "metal",
+    "puntaje": 0.11,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Qué hago con el aceite que sobró de freír?",
+    "esperada": "peligrosos",
+    "predicha": "peligrosos",
+    "puntaje": 0.7,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Los cubrebocas usados dónde van?",
+    "esperada": "sanitarios",
+    "predicha": "sanitarios",
+    "puntaje": 0.7,
+    "fuente": "clasificador y palabras clave"
+   }
+  ]
+ },
+ "faltas": {
+  "aciertos": 6,
+  "total": 8,
+  "detalle": [
+   {
+    "frase": "Quiero tirar plastco",
+    "esperada": "plastico",
+    "predicha": "desconocida",
+    "puntaje": -0.24,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "donde tiro el vidiro",
+    "esperada": "vidrio",
+    "predicha": "desconocida",
+    "puntaje": -0.45,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "tengo pilaz usadas",
+    "esperada": "electronicos",
+    "predicha": "electronicos",
+    "puntaje": -0.09,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "cascaras de frta",
+    "esperada": "organicos",
+    "predicha": "organicos",
+    "puntaje": 0.86,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "medicamntos caducados",
+    "esperada": "peligrosos",
+    "predicha": "peligrosos",
+    "puntaje": 0.96,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "latas de alumnio",
+    "esperada": "metal",
+    "predicha": "metal",
+    "puntaje": 1.36,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "cajas de carton mojadas",
+    "esperada": "papel_carton",
+    "predicha": "papel_carton",
+    "puntaje": 1.3,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "pañalez sucios",
+    "esperada": "sanitarios",
+    "predicha": "sanitarios",
+    "puntaje": 0.08,
+    "fuente": "clasificador"
+   }
+  ]
+ },
+ "fuera_dominio": {
+  "aciertos": 14,
+  "total": 16,
+  "detalle": [
+   {
+    "frase": "¿Qué clima habrá mañana?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.32,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Necesito deshacerme de un colchón viejo",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.43,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Cuánto cuesta un boleto de avión?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.19,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Recomiéndame una película",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": 0.16,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Quiero pedir una pizza",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.27,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Cómo está el tráfico hoy?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.41,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Cuéntame un chiste",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": 0.07,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿A qué hora juega México?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.18,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Quién ganó el mundial?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.08,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Ayúdame con mi tarea de matemáticas",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.14,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Cuál es la capital de Francia?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.23,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Quiero comprar un celular nuevo",
+    "esperada": "desconocida",
+    "predicha": "electronicos",
+    "puntaje": -0.09,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Qué receta me recomiendas?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.34,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Agenda una cita con el doctor",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.11,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Cuánto es 25 por 4?",
+    "esperada": "desconocida",
+    "predicha": "importancia",
+    "puntaje": 0.04,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Escríbeme un poema",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.01,
+    "fuente": "clasificador"
+   }
+  ]
+ },
+ "fase1": {
+  "aciertos": 28,
+  "total": 29,
+  "detalle": [
+   {
+    "frase": "Hola",
+    "esperada": "saludo",
+    "predicha": "saludo",
+    "puntaje": 1.68,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Dónde tiro las cáscaras de fruta?",
+    "esperada": "organicos",
+    "predicha": "organicos",
+    "puntaje": 0.78,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Gracias",
+    "esperada": "agradecimiento",
+    "predicha": "agradecimiento",
+    "puntaje": 2.1,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Buenos días",
+    "esperada": "saludo",
+    "predicha": "saludo",
+    "puntaje": 0.84,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Cómo separo las botellas de plástico?",
+    "esperada": "plastico",
+    "predicha": "plastico",
+    "puntaje": 0.79,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Y las bolsas de plástico?",
+    "esperada": "plastico",
+    "predicha": "plastico",
+    "puntaje": 0.91,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Adiós",
+    "esperada": "despedida",
+    "predicha": "despedida",
+    "puntaje": 0.96,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Tengo cajas de cartón y periódicos viejos",
+    "esperada": "papel_carton",
+    "predicha": "papel_carton",
+    "puntaje": 1.33,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Qué hago con una caja de pizza sucia?",
+    "esperada": "papel_carton",
+    "predicha": "papel_carton",
+    "puntaje": 0.47,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Los frascos de vidrio se reciclan?",
+    "esperada": "vidrio",
+    "predicha": "vidrio",
+    "puntaje": 1.47,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Y los focos?",
+    "esperada": "vidrio",
+    "predicha": "vidrio",
+    "puntaje": 0.11,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "salir",
+    "esperada": "despedida",
+    "predicha": "despedida",
+    "puntaje": 0.81,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿DÓNDE TIRO LAS LATAS DE ALUMINIO?",
+    "esperada": "metal",
+    "predicha": "metal",
+    "puntaje": 0.93,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "gracias",
+    "esperada": "agradecimiento",
+    "predicha": "agradecimiento",
+    "puntaje": 2.1,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Tengo pilas usadas y un celular viejo",
+    "esperada": "electronicos",
+    "predicha": "electronicos",
+    "puntaje": 1.47,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Dónde las puedo llevar?",
+    "esperada": "acopio",
+    "predicha": "acopio",
+    "puntaje": 0.78,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Se me caducaron unos medicamentos",
+    "esperada": "peligrosos",
+    "predicha": "peligrosos",
+    "puntaje": 0.94,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Y el aceite de cocina usado?",
+    "esperada": "peligrosos",
+    "predicha": "peligrosos",
+    "puntaje": 0.95,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "¿Dónde van los pañales y el papel higiénico?",
+    "esperada": "sanitarios",
+    "predicha": "sanitarios",
+    "puntaje": 1.22,
+    "fuente": "clasificador y palabras clave"
+   },
+   {
+    "frase": "Hasta luego",
+    "esperada": "despedida",
+    "predicha": "despedida",
+    "puntaje": 0.91,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Qué día pasa el camión de la basura?",
+    "esperada": "recoleccion",
+    "predicha": "recoleccion",
+    "puntaje": 1.0,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Hay un centro de acopio cerca?",
+    "esperada": "acopio",
+    "predicha": "acopio",
+    "puntaje": 0.94,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Qué puedes hacer?",
+    "esperada": "ayuda",
+    "predicha": "ayuda",
+    "puntaje": 0.73,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Dame consejos para generar menos basura",
+    "esperada": "consejos",
+    "predicha": "consejos",
+    "puntaje": 1.17,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Perfecto, gracias",
+    "esperada": "agradecimiento",
+    "predicha": "agradecimiento",
+    "puntaje": 0.88,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Por qué es importante reciclar?",
+    "esperada": "importancia",
+    "predicha": "importancia",
+    "puntaje": 1.04,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Qué clima habrá mañana?",
+    "esperada": "desconocida",
+    "predicha": "desconocida",
+    "puntaje": -0.32,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "Quiero tirar plastco",
+    "esperada": "plastico",
+    "predicha": "desconocida",
+    "puntaje": -0.24,
+    "fuente": "clasificador"
+   },
+   {
+    "frase": "¿Dónde tiro botellas de plástico y latas?",
+    "esperada": "plastico",
+    "predicha": "plastico",
+    "puntaje": 0.43,
+    "fuente": "clasificador y palabras clave"
+   }
+  ]
+ }
+}

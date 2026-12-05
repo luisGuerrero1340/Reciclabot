@@ -1,0 +1,30 @@
+Prueba funcional de la interfaz web de ReciclaBot — 2026-12-04 20:58
+URL: http://localhost:8765
+
+OK    La aplicación carga y muestra el servicio activo
+OK    Chat: consulta de texto con advertencia de seguridad
+        ↳ Las pilas, baterías, celulares, cargadores, cables y demás aparatos el
+OK    Chat: reconoce el material (vidrio)
+        ↳ Las botellas y los frascos de vidrio van en inorgánicos reciclables: e
+OK    Chat: usa la memoria de la conversación
+        ↳ Sobre vidrio (por lo que veníamos platicando): Lleva las botellas y fr
+OK    Chat: rechaza una consulta fuera de tema
+        ↳ No logré identificar tu consulta. Puedo ayudarte con orgánicos, plásti
+OK    Chat: texto + foto (cartón)
+        ↳ La foto parece cartón (confianza 100%). Va en inorgánicos reciclables
+OK    Chat: foto dudosa + texto (el agente fusiona la evidencia)
+        ↳ La foto no es concluyente para mí (plástico 47%, metal 39%), así que m
+OK    Errores: archivo dañado → mensaje claro, la app sigue funcionando
+        ↳ No pude completar la operación. No pude abrir la imagen: El archivo no es una imagen válid
+OK    Errores: la conversación continúa después de un error
+        ↳ ¡Con gusto! Cada residuo bien separado cuenta. ¿Tienes otra
+OK    Clasificador: foto de vidrio → clase, contenedor y probabilidades
+OK    Guía de separación visible
+OK    Cómo funciona: arquitectura y métricas
+OK    Uso responsable visible
+OK    Monitoreo: contadores por endpoint
+OK    Nueva conversación borra el historial
+OK    La interfaz se adapta a la pantalla de un celular
+
+Resultado: 16/16 casos correctos.
+Capturas de pantalla en evidencias/capturas/.

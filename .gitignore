@@ -3,3 +3,12 @@ __pycache__/
 .ipynb_checkpoints/
 # salidas regeneradas al ejecutar los scripts fuera de su carpeta
 repo_reciclabot/
+
+# Fase 3: imágenes descargadas y caché de características (se regeneran al ejecutar)
+trashnet/
+tn/
+caracteristicas_resnet50.npz
+
+# Fase 4: registros del servicio y secretos locales (nunca se suben)
+logs/
+.streamlit/secrets.toml

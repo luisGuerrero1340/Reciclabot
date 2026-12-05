@@ -1,0 +1,5 @@
+# Solo para regenerar las evaluaciones, graficas y capturas (no hace falta para ejecutar la aplicacion).
+-r requirements.txt
+matplotlib>=3.7
+seaborn>=0.13
+playwright>=1.45

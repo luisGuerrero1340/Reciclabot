@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-04 20:28",
+  "equipo": {
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "procesador": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "nucleos": 16,
+    "gpu": false
+  },
+  "arranque": {
+    "api_lista_s": 2.4,
+    "primera_imagen_s": 5.1
+  },
+  "secuencial": {
+    "GET /health": {
+      "solicitudes": 50,
+      "ms_promedio": 2.5,
+      "ms_p50": 1.6,
+      "ms_p95": 8.0,
+      "ms_max": 18.4,
+      "errores": 0
+    },
+    "POST /chatbot": {
+      "solicitudes": 200,
+      "ms_promedio": 5.3,
+      "ms_p50": 3.4,
+      "ms_p95": 21.5,
+      "ms_max": 28.9,
+      "errores": 0
+    },
+    "POST /predict-image": {
+      "solicitudes": 40,
+      "ms_promedio": 49.7,
+      "ms_p50": 46.0,
+      "ms_p95": 65.7,
+      "ms_max": 67.4,
+      "errores": 0
+    },
+    "POST /agente (texto + imagen)": {
+      "solicitudes": 40,
+      "ms_promedio": 50.7,
+      "ms_p50": 46.6,
+      "ms_p95": 68.3,
+      "ms_max": 69.3,
+      "errores": 0
+    }
+  },
+  "concurrencia": {
+    "chatbot": [
+      {
+        "usuarios": 1,
+        "solicitudes": 240,
+        "ms_promedio": 5.2,
+        "ms_p50": 3.4,
+        "ms_p95": 19.4,
+        "ms_max": 28.3,
+        "errores": 0,
+        "solicitudes_por_segundo": 189.3
+      },
+      {
+        "usuarios": 4,
+        "solicitudes": 240,
+        "ms_promedio": 10.3,
+        "ms_p50": 9.4,
+        "ms_p95": 20.1,
+        "ms_max": 34.5,
+        "errores": 0,
+        "solicitudes_por_segundo": 372.5
+      },
+      {
+        "usuarios": 8,
+        "solicitudes": 240,
+        "ms_promedio": 21.5,
+        "ms_p50": 21.0,
+        "ms_p95": 29.0,
+        "ms_max": 40.6,
+        "errores": 0,
+        "solicitudes_por_segundo": 354.3
+      },
+      {
+        "usuarios": 16,
+        "solicitudes": 240,
+        "ms_promedio": 40.6,
+        "ms_p50": 41.0,
+        "ms_p95": 47.6,
+        "ms_max": 50.5,
+        "errores": 0,
+        "solicitudes_por_segundo": 373.7
+      },
+      {
+        "usuarios": 32,
+        "solicitudes": 240,
+        "ms_promedio": 81.8,
+        "ms_p50": 85.4,
+        "ms_p95": 92.3,
+        "ms_max": 97.5,
+        "errores": 0,
+        "solicitudes_por_segundo": 351.8
+      }
+    ],
+    "imagen": [
+      {
+        "usuarios": 1,
+        "solicitudes": 48,
+        "ms_promedio": 49.8,
+        "ms_p50": 45.8,
+        "ms_p95": 67.4,
+        "ms_max": 78.2,
+        "errores": 0,
+        "solicitudes_por_segundo": 20.0
+      },
+      {
+        "usuarios": 2,
+        "solicitudes": 48,
+        "ms_promedio": 82.0,
+        "ms_p50": 82.6,
+        "ms_p95": 84.3,
+        "ms_max": 92.8,
+        "errores": 0,
+        "solicitudes_por_segundo": 24.1
+      },
+      {
+        "usuarios": 4,
+        "solicitudes": 48,
+        "ms_promedio": 156.9,
+        "ms_p50": 158.8,
+        "ms_p95": 167.5,
+        "ms_max": 177.6,
+        "errores": 0,
+        "solicitudes_por_segundo": 24.7
+      },
+      {
+        "usuarios": 8,
+        "solicitudes": 48,
+        "ms_promedio": 292.1,
+        "ms_p50": 313.3,
+        "ms_p95": 318.9,
+        "ms_max": 323.4,
+        "errores": 0,
+        "solicitudes_por_segundo": 25.4
+      },
+      {
+        "usuarios": 16,
+        "solicitudes": 48,
+        "ms_promedio": 518.2,
+        "ms_p50": 609.0,
+        "ms_p95": 618.2,
+        "ms_max": 619.1,
+        "errores": 0,
+        "solicitudes_por_segundo": 25.8
+      }
+    ]
+  },
+  "duracion_total_s": 24.4
+}
