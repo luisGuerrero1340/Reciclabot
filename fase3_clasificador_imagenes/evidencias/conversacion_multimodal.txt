@@ -1,0 +1,26 @@
+Usuario: Hola
+ReciclaBot [saludo +1.46]: ¡Hola! Soy ReciclaBot, tu asistente para separar correctamente los residuos en casa. Pregúntame, por ejemplo, "¿dónde tiro las pilas?" o "¿cómo separo el plástico?". Escribe "ayuda" para ver todos los temas.
+
+Usuario: Te mando una foto, ¿qué tipo de residuo es?  [foto: glass119.jpg, real: vidrio]
+ReciclaBot [clasificar_imagen +0.28 | vidrio 100%]: La foto parece vidrio (confianza 100%). Va en inorgánicos reciclables (vidrio). Enjuágalo y retira la tapa; no lo mezcles con focos, espejos ni cerámica.
+
+Usuario: ¿En qué contenedor va esto?  [foto: cardboard269.jpg, real: cartón]
+ReciclaBot [desconocida -0.47 | cartón 100%]: La foto parece cartón (confianza 100%). Va en inorgánicos reciclables (papel y cartón). Aplánalo y verifica que esté limpio y seco.
+
+Usuario: Analiza esta imagen, por favor  [foto: metal259.jpg, real: metal]
+ReciclaBot [clasificar_imagen +0.58 | plástico 50%]: No estoy seguro: podría ser plástico (50%) o metal (36%). ¿Puedes enviar otra foto con mejor luz y el objeto completo, o decirme de qué material es?
+
+Usuario: ¿Dónde tiro esta botella de vidrio?  [foto: plastic429.jpg, real: plástico]
+ReciclaBot [vidrio +0.66 | plástico 100%]: La foto parece plástico (confianza 100%). Va en inorgánicos reciclables (plásticos). Vacíalo, enjuágalo y aplástalo. Nota: en tu mensaje mencionas vidrio, pero la foto no lo parece. Si el objeto sí es de vidrio: Las botellas y los frascos de vidrio van en inorgánicos reciclables: enjuágalos y retira las tapas.
+
+Usuario: Quiero clasificar una foto
+ReciclaBot [clasificar_imagen +0.64]: ¡Claro! Adjunta la foto del residuo y te digo de qué material parece, en qué contenedor va y cómo prepararlo.
+
+Usuario: ¿Qué hago con las pilas usadas?
+ReciclaBot [electronicos +0.57]: Las pilas, baterías, celulares, cargadores, cables y demás aparatos electrónicos son residuos de manejo especial: no van en la basura común porque contienen metales pesados. Guárdalos en una bolsa o caja aparte y llévalos a un punto de acopio de electrónicos (por ejemplo, jornadas como el Reciclatrón en la Ciudad de México) o a los contenedores de pilas que hay en escuelas, plazas y tiendas participantes.
+
+Usuario: ¿Qué clima habrá mañana?
+ReciclaBot [desconocida -0.47]: No logré identificar tu consulta. Puedo ayudarte con orgánicos, plásticos, papel y cartón, vidrio, metales, electrónicos, residuos peligrosos, residuos sanitarios, centros de acopio, recolección y consejos. Intenta mencionar el material, por ejemplo: "¿dónde tiro los frascos de vidrio?".
+
+Usuario: Gracias, adiós
+ReciclaBot [agradecimiento +0.93]: ¡Con gusto! Cada residuo bien separado cuenta. ¿Tienes otra duda sobre reciclaje?

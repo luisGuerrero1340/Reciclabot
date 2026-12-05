@@ -1,0 +1,12 @@
+                        precision    recall  f1-score   support
+
+                cartón      0.962     0.833     0.893        60
+                vidrio      0.910     0.934     0.922        76
+                 metal      0.864     0.919     0.891        62
+                 papel      0.840     0.944     0.889        89
+              plástico      0.899     0.849     0.873        73
+basura (no reciclable)      0.867     0.650     0.743        20
+
+              accuracy                          0.887       380
+             macro avg      0.890     0.855     0.868       380
+          weighted avg      0.890     0.887     0.886       380

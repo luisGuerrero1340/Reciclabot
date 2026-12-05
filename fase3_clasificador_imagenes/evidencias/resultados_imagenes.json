@@ -1,0 +1,360 @@
+{
+ "dataset": {
+  "total": 2527,
+  "por_clase": {
+   "cartón": 403,
+   "vidrio": 501,
+   "metal": 410,
+   "papel": 594,
+   "plástico": 482,
+   "basura (no reciclable)": 137
+  },
+  "entrenamiento": 1768,
+  "validacion": 379,
+  "prueba": 380,
+  "entrenamiento_aumentado": 3536,
+  "particion": {
+   "cartón": [
+    282,
+    61,
+    60
+   ],
+   "vidrio": [
+    350,
+    75,
+    76
+   ],
+   "metal": [
+    287,
+    61,
+    62
+   ],
+   "papel": [
+    416,
+    89,
+    89
+   ],
+   "plástico": [
+    337,
+    72,
+    73
+   ],
+   "basura (no reciclable)": [
+    96,
+    21,
+    20
+   ]
+  }
+ },
+ "modelo": {
+  "base": "ResNet50 (ImageNet, congelada)",
+  "parametros_entrenables": 12294,
+  "parametros_congelados": 23587712,
+  "epocas": 20,
+  "mejor_epoca": 12,
+  "val_accuracy": 0.902,
+  "pesos_clase": {
+   "cartón": 1.04,
+   "vidrio": 0.84,
+   "metal": 1.03,
+   "papel": 0.71,
+   "plástico": 0.87,
+   "basura": 3.07
+  },
+  "segundos_extraccion": 0,
+  "dispositivo": "CPU"
+ },
+ "metricas": {
+  "accuracy": 0.887,
+  "precision_macro": 0.89,
+  "recall_macro": 0.855,
+  "f1_macro": 0.868
+ },
+ "reporte_clases": {
+  "cartón": {
+   "precision": 0.962,
+   "recall": 0.833,
+   "f1-score": 0.893,
+   "support": 60.0
+  },
+  "vidrio": {
+   "precision": 0.91,
+   "recall": 0.934,
+   "f1-score": 0.922,
+   "support": 76.0
+  },
+  "metal": {
+   "precision": 0.864,
+   "recall": 0.919,
+   "f1-score": 0.891,
+   "support": 62.0
+  },
+  "papel": {
+   "precision": 0.84,
+   "recall": 0.944,
+   "f1-score": 0.889,
+   "support": 89.0
+  },
+  "plástico": {
+   "precision": 0.899,
+   "recall": 0.849,
+   "f1-score": 0.873,
+   "support": 73.0
+  },
+  "basura (no reciclable)": {
+   "precision": 0.867,
+   "recall": 0.65,
+   "f1-score": 0.743,
+   "support": 20.0
+  }
+ },
+ "matriz": [
+  [
+   50,
+   0,
+   0,
+   8,
+   1,
+   1
+  ],
+  [
+   0,
+   71,
+   1,
+   1,
+   3,
+   0
+  ],
+  [
+   0,
+   2,
+   57,
+   2,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   3,
+   84,
+   1,
+   0
+  ],
+  [
+   0,
+   4,
+   5,
+   1,
+   62,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   4,
+   1,
+   13
+  ]
+ ],
+ "clases": [
+  "cartón",
+  "vidrio",
+  "metal",
+  "papel",
+  "plástico",
+  "basura (no reciclable)"
+ ],
+ "clases_cortas": [
+  "cartón",
+  "vidrio",
+  "metal",
+  "papel",
+  "plástico",
+  "basura"
+ ],
+ "errores": {
+  "total": 43,
+  "top": [
+   {
+    "archivo": "trash104.jpg",
+    "real": "basura (no reciclable)",
+    "predicha": "papel",
+    "confianza": 0.985
+   },
+   {
+    "archivo": "cardboard128.jpg",
+    "real": "cartón",
+    "predicha": "papel",
+    "confianza": 0.981
+   },
+   {
+    "archivo": "plastic436.jpg",
+    "real": "plástico",
+    "predicha": "metal",
+    "confianza": 0.979
+   },
+   {
+    "archivo": "cardboard392.jpg",
+    "real": "cartón",
+    "predicha": "papel",
+    "confianza": 0.978
+   },
+   {
+    "archivo": "trash89.jpg",
+    "real": "basura (no reciclable)",
+    "predicha": "papel",
+    "confianza": 0.969
+   },
+   {
+    "archivo": "glass55.jpg",
+    "real": "vidrio",
+    "predicha": "plástico",
+    "confianza": 0.967
+   }
+  ]
+ },
+ "confianza": {
+  "umbral": 0.6,
+  "baja": 25,
+  "pct_baja": 0.066,
+  "acc_alta": 0.913,
+  "acc_baja": 0.52,
+  "errores_seguros": 31
+ },
+ "acc_contenedor": 0.911,
+ "acc_contenedor_alta": 0.93,
+ "texto": {
+  "accuracy": 0.863,
+  "f1_macro": 0.86,
+  "accuracy_fase2": 0.863
+ },
+ "demo": [
+  {
+   "entrada": "Hola",
+   "imagen": null,
+   "operaciones": [
+    "texto"
+   ],
+   "intencion": "saludo",
+   "puntaje": 1.46,
+   "clase": null,
+   "confianza": null,
+   "respuesta": "¡Hola! Soy ReciclaBot, tu asistente para separar correctamente los residuos en casa. Pregúntame, por ejemplo, \"¿dónde tiro las pilas?\" o \"¿cómo separo el plástico?\". Escribe \"ayuda\" para ver todos los temas."
+  },
+  {
+   "entrada": "Te mando una foto, ¿qué tipo de residuo es?",
+   "imagen": "glass119.jpg",
+   "operaciones": [
+    "texto",
+    "imagen",
+    "comunicacion"
+   ],
+   "intencion": "clasificar_imagen",
+   "puntaje": 0.28,
+   "clase": "vidrio",
+   "confianza": 1.0,
+   "respuesta": "La foto parece vidrio (confianza 100%). Va en inorgánicos reciclables (vidrio). Enjuágalo y retira la tapa; no lo mezcles con focos, espejos ni cerámica.",
+   "clase_real": "vidrio"
+  },
+  {
+   "entrada": "¿En qué contenedor va esto?",
+   "imagen": "cardboard269.jpg",
+   "operaciones": [
+    "texto",
+    "imagen",
+    "comunicacion"
+   ],
+   "intencion": "desconocida",
+   "puntaje": -0.47,
+   "clase": "cartón",
+   "confianza": 1.0,
+   "respuesta": "La foto parece cartón (confianza 100%). Va en inorgánicos reciclables (papel y cartón). Aplánalo y verifica que esté limpio y seco.",
+   "clase_real": "cartón"
+  },
+  {
+   "entrada": "Analiza esta imagen, por favor",
+   "imagen": "metal259.jpg",
+   "operaciones": [
+    "texto",
+    "imagen",
+    "comunicacion"
+   ],
+   "intencion": "clasificar_imagen",
+   "puntaje": 0.58,
+   "clase": "plástico",
+   "confianza": 0.496,
+   "respuesta": "No estoy seguro: podría ser plástico (50%) o metal (36%). ¿Puedes enviar otra foto con mejor luz y el objeto completo, o decirme de qué material es?",
+   "clase_real": "metal"
+  },
+  {
+   "entrada": "¿Dónde tiro esta botella de vidrio?",
+   "imagen": "plastic429.jpg",
+   "operaciones": [
+    "texto",
+    "imagen",
+    "comunicacion"
+   ],
+   "intencion": "vidrio",
+   "puntaje": 0.66,
+   "clase": "plástico",
+   "confianza": 1.0,
+   "respuesta": "La foto parece plástico (confianza 100%). Va en inorgánicos reciclables (plásticos). Vacíalo, enjuágalo y aplástalo. Nota: en tu mensaje mencionas vidrio, pero la foto no lo parece. Si el objeto sí es de vidrio: Las botellas y los frascos de vidrio van en inorgánicos reciclables: enjuágalos y retira las tapas.",
+   "clase_real": "plástico"
+  },
+  {
+   "entrada": "Quiero clasificar una foto",
+   "imagen": null,
+   "operaciones": [
+    "texto"
+   ],
+   "intencion": "clasificar_imagen",
+   "puntaje": 0.64,
+   "clase": null,
+   "confianza": null,
+   "respuesta": "¡Claro! Adjunta la foto del residuo y te digo de qué material parece, en qué contenedor va y cómo prepararlo."
+  },
+  {
+   "entrada": "¿Qué hago con las pilas usadas?",
+   "imagen": null,
+   "operaciones": [
+    "texto"
+   ],
+   "intencion": "electronicos",
+   "puntaje": 0.57,
+   "clase": null,
+   "confianza": null,
+   "respuesta": "Las pilas, baterías, celulares, cargadores, cables y demás aparatos electrónicos son residuos de manejo especial: no van en la basura común porque contienen metales pesados. Guárdalos en una bolsa o caja aparte y llévalos a un punto de acopio de electrónicos (por ejemplo, jornadas como el Reciclatrón en la Ciudad de México) o a los contenedores de pilas que hay en escuelas, plazas y tiendas participantes."
+  },
+  {
+   "entrada": "¿Qué clima habrá mañana?",
+   "imagen": null,
+   "operaciones": [
+    "texto"
+   ],
+   "intencion": "desconocida",
+   "puntaje": -0.47,
+   "clase": null,
+   "confianza": null,
+   "respuesta": "No logré identificar tu consulta. Puedo ayudarte con orgánicos, plásticos, papel y cartón, vidrio, metales, electrónicos, residuos peligrosos, residuos sanitarios, centros de acopio, recolección y consejos. Intenta mencionar el material, por ejemplo: \"¿dónde tiro los frascos de vidrio?\"."
+  },
+  {
+   "entrada": "Gracias, adiós",
+   "imagen": null,
+   "operaciones": [
+    "texto"
+   ],
+   "intencion": "agradecimiento",
+   "puntaje": 0.93,
+   "clase": null,
+   "confianza": null,
+   "respuesta": "¡Con gusto! Cada residuo bien separado cuenta. ¿Tienes otra duda sobre reciclaje?"
+  }
+ ],
+ "versiones": {
+  "python": "3.12.1",
+  "tensorflow": "2.19.0",
+  "sklearn": "1.5.2"
+ }
+}
