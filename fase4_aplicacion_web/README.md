@@ -5,7 +5,7 @@ Versión final de ReciclaBot: una **aplicación web** (Streamlit) que consume un
 
 ![Arquitectura](docs/arquitectura_final.png)
 
-- **URL pública:** *(pendiente: pegar aquí la URL de Streamlit Community Cloud)*
+- **URL pública:** <https://reciclabot.streamlit.app>
 - **Guía de despliegue:** [DESPLIEGUE.md](DESPLIEGUE.md)
 
 ## Cómo ejecutarlo

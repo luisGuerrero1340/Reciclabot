@@ -91,6 +91,6 @@ cd ../fase3_clasificador_imagenes && python reciclabot_multimodal.py   # Fase 3:
 
 ## Fase 4 · `fase4_aplicacion_web/` (proyecto final)
 
-Aplicación web desplegable: `streamlit run fase4_aplicacion_web/app.py`. La interfaz consume la API REST (`/chatbot`, `/predict-image`, `/agente`, `/health`, `/metrics`), donde el agente híbrido decide cómo responder con el texto, la imagen y la memoria de la conversación. Incluye 36 pruebas unitarias, 22 casos funcionales de la API, pruebas de carga y 16 casos de interfaz de extremo a extremo.
+Aplicación publicada en <https://reciclabot.streamlit.app>. Para ejecutarla en local: `streamlit run fase4_aplicacion_web/app.py`. La interfaz consume la API REST (`/chatbot`, `/predict-image`, `/agente`, `/health`, `/metrics`), donde el agente híbrido decide cómo responder con el texto, la imagen y la memoria de la conversación. Incluye 36 pruebas unitarias, 22 casos funcionales de la API, pruebas de carga y 16 casos de interfaz de extremo a extremo.
 
 **Resultados:** chatbot + agente accuracy 0.861 y F1 macro 0.865 (122 frases de prueba, 18 clases); clasificador visual accuracy 0.887 y F1 macro 0.868 (380 fotos). La API responde consultas de texto en 3 ms y fotos en 46 ms (mediana, CPU). Ver [`fase4_aplicacion_web/README.md`](fase4_aplicacion_web/README.md) y [`fase4_aplicacion_web/DESPLIEGUE.md`](fase4_aplicacion_web/DESPLIEGUE.md).
